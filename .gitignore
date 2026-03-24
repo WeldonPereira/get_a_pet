@@ -1,0 +1,121 @@
+# =========================
+# NODE MODULES
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# BUILD / DIST
+# =========================
+dist/
+build/
+.next/
+out/
+coverage/
+
+# =========================
+# ENV FILES (SENSÍVEIS)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# LOGS
+# =========================
+logs/
+*.log
+
+# =========================
+# SISTEMA OPERACIONAL
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# EDITORES / IDEs
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# UPLOADS / IMAGENS
+# =========================
+uploads/
+public/uploads/
+images/
+public/images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# uploads/*
+# !uploads/.gitkeep
+
+# =========================
+# CACHE
+# =========================
+.cache/
+.temp/
+.tmp/
+
+# =========================
+# TESTES
+# =========================
+coverage/
+jest-cache/
+
+# =========================
+# DOCKER
+# =========================
+docker-compose.override.yml
+
+# =========================
+# BANCO DE DADOS LOCAL
+# =========================
+*.db
+*.sqlite
+
+# =========================
+# ARQUIVOS DE CONFIG LOCAL
+# =========================
+*.local
+*.config.js
+
+# =========================
+# FRONTEND (React / Vite / Next etc.)
+# =========================
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# MONGODB DUMPS / BACKUPS
+# =========================
+dump/
+*.bson
+*.json
+
+# =========================
+# TIPOSCRIPT
+# =========================
+*.tsbuildinfo
+
+# =========================
+# MISC
+# =========================
+*.pid
+*.seed
+*.tgz
